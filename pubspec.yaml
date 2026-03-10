@@ -1,0 +1,77 @@
+# ============================================================================
+# Income Tax & Salary Calculator India 2025
+# ----------------------------------------------------------------------------
+# 100% offline-first. No Firebase. No external APIs.
+# Feature-First Clean Architecture with Riverpod state management.
+# ============================================================================
+
+name: salary_calculator_india
+description: >
+  A comprehensive offline income tax and salary calculator for India (FY 2025-26).
+  Supports Old & New Tax Regimes, HRA, 80C/80D deductions, and visual breakdowns.
+
+publish_to: "none" # Not intended for pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.2.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # --- State Management ---
+  # Riverpod: Compile-safe, testable, provider-based state management.
+  flutter_riverpod: ^2.6.1
+
+  # --- Navigation ---
+  # GoRouter: Declarative, URL-based routing with deep-link support.
+  go_router: ^14.8.1
+
+  # --- Local Storage (Offline-First) ---
+  # Hive: Lightweight, blazing-fast key-value store. No native deps.
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+
+  # --- UI / Typography ---
+  # Google Fonts: Access to the full Google Fonts catalog for clean typography.
+  google_fonts: ^6.2.1
+
+  # --- Charts & Visualization ---
+  # FL Chart: Highly customizable charts (pie, bar, line) for tax breakdowns.
+  fl_chart: ^0.70.2
+
+  # --- Monetization ---
+  # Google Mobile Ads: Banner & interstitial ads for free-tier monetization.
+  google_mobile_ads: ^5.3.0
+
+  # --- Ratings ---
+  # In-App Review: Native Google Play review dialog for organic 4.5+ ratings.
+  in_app_review: ^2.0.10
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # Linting rules for strict, clean Dart code.
+  flutter_lints: ^5.0.0
+
+  # Hive code generation for type adapters.
+  hive_generator: ^2.0.1
+  build_runner: ^2.4.13
+
+  # App launcher icon generation from a single source image.
+  flutter_launcher_icons: ^0.13.1
+
+# ── Launcher Icon Configuration ──────────────────────────────────────────────
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/app_logo.png"
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/

@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir:*)",
+      "Bash(dart run:*)",
+      "Bash(dart analyze:*)",
+      "Bash(mv:*)",
+      "Bash(flutter pub:*)"
+    ]
+  }
+}
